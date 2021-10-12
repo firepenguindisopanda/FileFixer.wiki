@@ -3,9 +3,7 @@ Welcome to the FileFixer wiki!
 ## What is FileFixer?
 The myElearning platform for our University allows teachers to download assignments. These assignment files are named using one convention.
 The teachers are allowed to upload the student's file for feedback using a different naming convention.
-
------
-### FileFixer is an application that is able to view the contents of a folder called filesToRename. The application renames the files in this folder and places the renamed files in a subfolder called renamedFiles.
+FileFixer is an application that is able to view the contents of a folder called filesToRename. The application renames the files in this folder and places the renamed files in a subfolder called renamedFiles.
 
 
 -----
