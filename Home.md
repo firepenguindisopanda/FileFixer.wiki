@@ -9,9 +9,9 @@
 **Conformance to SOLID:** The two design patterns used allow the program to conform to SOLID design principles, namely, the Single Responsibility principle as each class has a different responsibility, the Interface Segregation Principle as interfaces as segregated and the Open/Close Principle as interfaces are closed to modification but open to extension.
 
 **Class diagram:**
-![Composite Design Pattern Class Diagram](https://imgur.com/Df7ntVE)
-![Composite Design Pattern Class Diagram](https://github.com/6ixGhad/Image/blob/e38315cad646b937b195eab9535ccbd11f1b9c15/CamScanner%2011-22-2021%2000.35_1.jpg)
-![Iterator Design Pattern Class Diagram](https://imgur.com/WCM72YN)
+![Composite Design Pattern Class Diagram](https://github.com/6ixGhad/Image/blob/94404575ac21d08d52962c43881396b740ed137d/Capture2.JPG)
+
+![Iterator Design Pattern Class Diagram](https://github.com/6ixGhad/Image/blob/94404575ac21d08d52962c43881396b740ed137d/image.png)
 
 
 **Implementation:**
