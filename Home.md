@@ -10,7 +10,7 @@
 
 **Class diagram:**
 ![Composite Design Pattern Class Diagram](https://imgur.com/Df7ntVE)
-![Composite Design Pattern Class Diagram](https://imgur.com/FRiAGVM)
+![Composite Design Pattern Class Diagram](https://github.com/6ixGhad/Image/blob/e38315cad646b937b195eab9535ccbd11f1b9c15/CamScanner%2011-22-2021%2000.35_1.jpg)
 ![Iterator Design Pattern Class Diagram](https://imgur.com/WCM72YN)
 
 
