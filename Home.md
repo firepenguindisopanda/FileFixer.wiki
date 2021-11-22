@@ -34,4 +34,23 @@ The filesToRename folder is created automatically upon running the program and i
 in the filesToRename folder named _renamedFiles_
 * A txt file will also be created in the root directory of the project folder that contains a list of missing submissions as well as flagged submissions.
 
-Testing and Evaluation: Test Cases and Suites, Demo video link (TO BE DONE BY NICK)
+Testing and Evaluation: Test Cases and Suites, Demo video link:
+ReaderTest:
+- testLoadCsvData()
+- testLoadDirectoryFiles()
+StudentTest:
+- testStudentInstantiation()
+- testGetNameOfStudent()
+- testGetIDOfStudent()
+- testGetPIDOfStudent()
+- testGetStudentAttendance()
+- testToStringOfStudentClass()
+ToRenameTest:
+- testGetToBeRenamedList()
+- testAddToList()
+- testStudentInstantiation()
+- testGetNameOfStudent()
+- testGetIDOfStudent()
+- testGetPIDOfStudent()
+- testGetStudentAttendance()
+- testToStringOfStudentClass()
