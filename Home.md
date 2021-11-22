@@ -10,6 +10,7 @@
 
 **Class diagram:**
 ![Composite Design Pattern Class Diagram](https://imgur.com/Df7ntVE)
+![Composite Design Pattern Class Diagram](https://imgur.com/FRiAGVM)
 ![Iterator Design Pattern Class Diagram](https://imgur.com/WCM72YN)
 
 
