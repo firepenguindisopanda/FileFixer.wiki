@@ -8,7 +8,8 @@
      **Conformance to SOLID:** The two design patterns used allow the program to conform to SOLID design principles, namely, the Single Responsibility principle as each class has a different responsibility, the Interface Segregation Principle as interfaces as segregated and the Open/Close Principle as interfaces are closed to modification but open to extension.
 
      **Class diagram:**
-
+![Composite Design Pattern Class Diagram](https://imgur.com/Df7ntVE)
+![Iterator Design Pattern Class Diagram](https://imgur.com/WCM72YN)
 
 
 - Implementation: How to run, Setup requirements
