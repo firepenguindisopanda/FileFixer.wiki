@@ -92,6 +92,8 @@ ToRenameTest:
 
 **Use Cases**
 
+----------------------------------------------------------------------------------------------------------------------------------------------
+
 **Use Case:** Test1 - Missing .pdf files
 
 **Actors:** User (initiator)
@@ -101,6 +103,8 @@ ToRenameTest:
 **Type:** primary
 
 **Overview:** A user places a .csv file in the /filesToRename directory and 0 PDF files. The user starts the program and the missing files are listed in the missingSubmissions.txt in the /project directory.
+
+----------------------------------------------------------------------------------------------------------------------------------------------
 
 **Use Case:** Test2 – All Valid
 
@@ -112,6 +116,8 @@ ToRenameTest:
 
 **Overview:** A user places a .csv file in the /filesToRename directory and 49 PDF files. The user starts the program and the files are renamed to conform to convention(2) and copied to the renamedFiles folder in the /filesToRename directory.
 
+----------------------------------------------------------------------------------------------------------------------------------------------
+
 **Use Case:** Test3 – 30 Valid
 **Actors:** User (initiator)
 
@@ -120,6 +126,8 @@ ToRenameTest:
 **Type:** primary
 
 **Overview:** A user places a .csv file in the /filesToRename directory and 30 PDF files. The user starts the program and the files which are successfully renamed to conform to convention(2) are copied to the renamedFiles folder in the /filesToRename directory. Those which can’t be renamed are listed in the missingSubmissions.txt in the /project directory.
+
+----------------------------------------------------------------------------------------------------------------------------------------------
 
 **Target Students**
 
