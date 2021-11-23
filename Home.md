@@ -90,7 +90,8 @@ ToRenameTest:
 
 
 
-Use Cases
+**Use Cases**
+
 Use Case: Test1 - Missing .pdf files
 Actors: User (initiator)
 Purpose: Test outcome of present  “.csv “ file and missing “ .pdf “.
