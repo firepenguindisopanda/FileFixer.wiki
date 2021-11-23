@@ -1,6 +1,5 @@
 - Introduction: Team Members, Project scope and purpose (TO BE DONE BY LORENZO)
 
-- Analysis: Major requirements and use cases, Target students (TO BE DONE BY NIKAL)
 
 **Design:** 
 
