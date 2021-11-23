@@ -3,8 +3,11 @@
 **Project Team Members**
 
 Jeremy De Freitas 816018479
+
 Lorenzo La Caille 816015560 
+
 Nicholas Smith 816015916
+
 Nickal Winter 816015181  
 
 
