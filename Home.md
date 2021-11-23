@@ -60,3 +60,45 @@ ToRenameTest:
 - testGetPIDOfStudent()
 - testGetStudentAttendance()
 - testToStringOfStudentClass()
+
+
+**Analysis:**
+
+User Requirements 
+•	The user shall place the project folder on their desktop.
+•	The user shall place the filesToRename folder in the project folder.
+•	The user shall place the relevant files in the filesToRename folder “ .csv / .pdf “.
+•	The user shall press enter to start the program.
+
+System Requirements 
+•	The program directories shall be dynamic and cater for both Mac and Windows.
+•	The program shall check the project /filesToRename directory for the “ .csv “ file and throw the appropriate error message if file is missing or read and store file data in a Student instance and array.
+•	The program shall check the project /filesToRename directory for the “ .pdf “ files and throw the appropriate error message if files are missing or read and store the files data in a ToRename instance, array and its list.
+•	The program shall create a renamedFiles folder in the /filesToRename directory.
+•	The program shall iterate through the ToRename array and rename all files which don’t match the required naming convention and copy all files to the renamedFiles folder.
+•	The program shall list all missing or problematic files in the missingSubmissions.txt in the /project directory.
+
+
+
+
+Use Cases
+Use Case: Test1 - Missing .pdf files
+Actors: User (initiator)
+Purpose: Test outcome of present  “.csv “ file and missing “ .pdf “.
+Type: primary
+Overview: A user places a .csv file in the /filesToRename directory and 0 PDF files. The user starts the program and the missing files are listed in the missingSubmissions.txt in the /project directory.
+
+Use Case: Test2 – All Valid
+Actors: User (initiator)
+Purpose: Test renaming outcome of present  “.csv “  and “ .pdf “ files conforming to convention(1).
+Type: primary
+Overview: A user places a .csv file in the /filesToRename directory and 49 PDF files. The user starts the program and the files are renamed to conform to convention(2) and copied to the renamedFiles folder in the /filesToRename directory.
+
+Use Case: Test3 – 30 Valid
+Actors: User (initiator)
+Purpose: Test renaming outcome of present  “.csv “  and “ .pdf “ files conforming and not conforming to convention(1).
+Type: primary
+Overview: A user places a .csv file in the /filesToRename directory and 30 PDF files. The user starts the program and the files which are successfully renamed to conform to convention(2) are copied to the renamedFiles folder in the /filesToRename directory. Those which can’t be renamed are listed in the missingSubmissions.txt in the /project directory.
+
+Target Students
+The target students are those who don’t follow assignment instructions and disregard the listed naming convention example.
