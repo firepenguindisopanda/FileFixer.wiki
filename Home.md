@@ -63,19 +63,29 @@ ToRenameTest:
 
 **Analysis:**
 
-User Requirements 
-•	The user shall place the project folder on their desktop.
-•	The user shall place the filesToRename folder in the project folder.
-•	The user shall place the relevant files in the filesToRename folder “ .csv / .pdf “.
-•	The user shall press enter to start the program.
+**User Requirements**
 
-System Requirements 
-•	The program directories shall be dynamic and cater for both Mac and Windows.
-•	The program shall check the project /filesToRename directory for the “ .csv “ file and throw the appropriate error message if file is missing or read and store file data in a Student instance and array.
-•	The program shall check the project /filesToRename directory for the “ .pdf “ files and throw the appropriate error message if files are missing or read and store the files data in a ToRename instance, array and its list.
-•	The program shall create a renamedFiles folder in the /filesToRename directory.
-•	The program shall iterate through the ToRename array and rename all files which don’t match the required naming convention and copy all files to the renamedFiles folder.
-•	The program shall list all missing or problematic files in the missingSubmissions.txt in the /project directory.
+*The user shall place the project folder on their desktop.
+
+*The user shall place the filesToRename folder in the project folder.
+
+*The user shall place the relevant files in the filesToRename folder “ .csv / .pdf “.
+
+*The user shall press enter to start the program.
+
+**System Requirements**
+ 
+*The program directories shall be dynamic and cater for both Mac and Windows.
+
+*The program shall check the project /filesToRename directory for the “ .csv “ file and throw the appropriate error message if file is missing or read and store file data in a Student instance and array.
+
+*The program shall check the project /filesToRename directory for the “ .pdf “ files and throw the appropriate error message if files are missing or read and store the files data in a ToRename instance, array and its list.
+
+*The program shall create a renamedFiles folder in the /filesToRename directory.
+
+*The program shall iterate through the ToRename array and rename all files which don’t match the required naming convention and copy all files to the renamedFiles folder.
+
+*The program shall list all missing or problematic files in the missingSubmissions.txt in the /project directory.
 
 
 
