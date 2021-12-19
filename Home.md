@@ -4,13 +4,13 @@
 
 **Project Team Members**
 
-Jeremy De Freitas 816018479
+Jeremy De Freitas 
 
-Lorenzo La Caille 816015560 
+Lorenzo La Caille 
 
-Nicholas Smith 816015916
+Nicholas Smith 
 
-Nickal Winter 816015181  
+Nickal Winter  
 
 
 **Project Scope**
